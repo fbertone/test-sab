@@ -14,12 +14,12 @@ const topics = [
   "FREIVMVB",
   "FVFGRZN SVFPNYR VGNYVNAB",
   "ZREPRBYBTVN",
-  "TRFGVBAR QRYYVZCERFN PBZZREPVNYR",
+  "TRFGVBAR QRYY'VZCERFN PBZZREPVNYR",
   "YN FBPVRGN' R Y'VZCERFN SNZVYVNER",
   "ZNEXRGVAT",
 ];
 
-import data from './quiz.json' with { type: 'json' };
+import data from './assets/quiz.json' with { type: 'json' };
 
 const getRandomElements = (count: number) => {
   // Scrambling the array
