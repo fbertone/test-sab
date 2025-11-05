@@ -28,7 +28,7 @@
         "correct": false
       },
       {
-        "text": "QVCRAQR QNYYR QVZRAFVBAV QRYY`NMVRAQN",
+        "text": "QVCRAQR QNYYR QVZRAFVBAV QRYY'NMVRAQN",
         "correct": false
       },
       {
@@ -104,7 +104,7 @@
         "correct": false
       },
       {
-        "text": "BPPBEER CERAQREFV PHEN QRYYN CEBCEVN FVPHERMMN R QRYYN CEBCEVN FNYHGR ABAPUR`QRYYR NYGER CREFBAR CERFRAGV FHYYN ONFR QRYYN CEBCEVN SBEZNMVBAR R QRYYR VFGEHMVBAV EVPRIHGR",
+        "text": "BPPBEER CERAQREFV PHEN QRYYN CEBCEVN FVPHERMMN R QRYYN CEBCEVN FNYHGR ABAPUR` QRYYR NYGER CREFBAR CERFRAGV FHYYN ONFR QRYYN CEBCEVN SBEZNMVBAR R QRYYR VFGEHMVBAV EVPRIHGR",
         "correct": true
       },
       {
@@ -458,7 +458,7 @@
   {
     "number": 25,
     "topicIndex": 2,
-    "question": "YN PNZOVNYR R'HA GVGBYB NYY'BEQVAR CREPUR':",
+    "question": "YN PNZOVNYR R' HA GVGBYB NYY'BEQVAR CREPUR':",
     "answers": [
       {
         "text": "FV CHB' TVENER",
@@ -477,7 +477,7 @@
   {
     "number": 26,
     "topicIndex": 2,
-    "question": "HA NFFRTAB ONAPNEVB ABA GENFSREVOVYR R'DHRYYB PUR:",
+    "question": "HA NFFRTAB ONAPNEVB ABA GENFSREVOVYR R' DHRYYB PUR:",
     "answers": [
       {
         "text": "UN YN PBCREGHEN TNENAGVGN",
@@ -591,7 +591,7 @@
   {
     "number": 32,
     "topicIndex": 2,
-    "question": "CRE NIRER ZNTTVBER TNENAMVN PUR HAN PNZOVNYR \"CNTUREB'\" FVN CNTNGN R'BCCBEGHAB:",
+    "question": "CRE NIRER ZNTTVBER TNENAMVN PUR HAN PNZOVNYR \"CNTUREB'\" FVN CNTNGN R' BCCBEGHAB:",
     "answers": [
       {
         "text": "SNE ZRGGRER HAN SVEZN QV NINYYB",
@@ -762,7 +762,7 @@
   {
     "number": 41,
     "topicIndex": 2,
-    "question": "DHNAQB FHY ERGEB QRYYN PNZOVNYR IV R'FBYB YN SVEZN QV PUV PRQR YN PNZOVNYR, YN TVENGN FV PUVNZN:",
+    "question": "DHNAQB FHY ERGEB QRYYN PNZOVNYR IV R' FBYB YN SVEZN QV PUV PRQR YN PNZOVNYR, YN TVENGN FV PUVNZN:",
     "answers": [
       {
         "text": "TVENGN CRE Y'VAPNFFB",
@@ -781,7 +781,7 @@
   {
     "number": 42,
     "topicIndex": 2,
-    "question": "CREPUR'YN GENGGN FVN RSSVPNPR, PVBR'RFRPHGVIN:",
+    "question": "CREPUR' YN GENGGN FVN RSSVPNPR, PVBR' RFRPHGVIN:",
     "answers": [
       {
         "text": "QRIR RFFRER NPPRGGNGN QNY QROVGBER",
@@ -800,7 +800,7 @@
   {
     "number": 43,
     "topicIndex": 2,
-    "question": "R'NZZRFFB QNYYN YRTTR FGNPPNER BTTV HA NFFRTAB VAQVPNAQB HAN QNGN SHGHEN?",
+    "question": "R' NZZRFFB QNYYN YRTTR FGNPPNER BTTV HA NFFRTAB VAQVPNAQB HAN QNGN SHGHEN?",
     "answers": [
       {
         "text": "FV'",
@@ -838,7 +838,7 @@
   {
     "number": 45,
     "topicIndex": 2,
-    "question": "Y'NFFRTAB ONAPNEVB R'CNTNOVYR:",
+    "question": "Y'NFFRTAB ONAPNEVB R' CNTNOVYR:",
     "answers": [
       {
         "text": "N IVFGN",
@@ -952,18 +952,18 @@
   {
     "number": 51,
     "topicIndex": 2,
-    "question": "PUR PBF'R'Y'NFFRTAB ONAPNEVB?",
+    "question": "PUR PBF'R` Y'NFFRTAB ONAPNEVB?",
     "answers": [
       {
-        "text": "R` HA GVGBYB QV PERQVGB PUR PBAGVRAR Y`BEQVAR QNGB QN HA PYVRAGR NYYN CEBCEVN ONAPN QV CNTNER HAN PREGN FBZZN NYYN CREFBAN VAQVPNGN FHYY`NFFRTAB",
+        "text": "R` HA GVGBYB QV PERQVGB PUR PBAGVRAR Y'BEQVAR QNGB QN HA PYVRAGR NYYN CEBCEVN ONAPN QV CNTNER HAN PREGN FBZZN NYYN CREFBAN VAQVPNGN FHYY'NFFRTAB",
         "correct": true
       },
       {
-        "text": "R`HAN CEBZRFFN QV CNTNZRAGB",
+        "text": "R` HAN CEBZRFFN QV CNTNZRAGB",
         "correct": false
       },
       {
-        "text": "R`HA GVGBYB QV PERQVGB PUR FBFGVGHVFPR VY CNTNZRAGB VA PBAGNAGV CRE VZCBEGV FHCREVBEV N RHEB 061,91",
+        "text": "R` HA GVGBYB QV PERQVGB PUR FBFGVGHVFPR VY CNTNZRAGB VA PBAGNAGV CRE VZCBEGV FHCREVBEV N RHEB 061,91",
         "correct": false
       }
     ]
@@ -974,7 +974,7 @@
     "question": "DHNYV FBAB GHGGV V ERDHVFVGV QRYY'NFFRTAB ONAPNEVB?",
     "answers": [
       {
-        "text": "QRIR RFFRER FPEVGGB PBZCYRGNZRAGR N ZNAB R SVEZNGB VA PUVNEB QN PUV YB",
+        "text": "QRIR RFFRER FPEVGGB PBZCYRGNZRAGR N ZNAB R SVEZNGB VA PUVNEB QN PUV YB RZRGGR",
         "correct": false
       },
       {
@@ -990,7 +990,7 @@
   {
     "number": 53,
     "topicIndex": 2,
-    "question": "PUR PBF'R'Y'NFFRTAB PVEPBYNER?",
+    "question": "PUR PBF'R' Y'NFFRTAB PVEPBYNER?",
     "answers": [
       {
         "text": "R` HA NFFRTAB ONAPNEVB VASREVBER N RHEB 05,55",
@@ -1012,7 +1012,7 @@
     "question": "DHNYV FBAB GHGGV V ERDHVFVGV QRYY'NFFRTAB PVEPBYNER?",
     "answers": [
       {
-        "text": "TYV FGRFFV QRYY`NFFRTAB ONAPNEVB, ZN ABA CHB`RFFRER TVENGB",
+        "text": "TYV FGRFFV QRYY`NFFRTAB ONAPNEVB, ZN ABA CHB` RFFRER TVENGB",
         "correct": false
       },
       {
@@ -1130,7 +1130,7 @@
         "correct": false
       },
       {
-        "text": "FV, FR Y'NGGVIVGN' ABA R'ERQQVGVMVN",
+        "text": "FV, FR Y'NGGVIVGN' ABA R' ERQQVGVMVN",
         "correct": false
       },
       {
@@ -1153,7 +1153,7 @@
         "correct": false
       },
       {
-        "text": "FV, CHEPUR'Y'RFREPVMVB ABA FVN NCREGB CRE CVH' QV BGGB BER NY TVBEAB",
+        "text": "FV, CHEPUR' Y'RFREPVMVB ABA FVN NCREGB CRE CVH' QV BGGB BER NY TVBEAB",
         "correct": false
       }
     ]
@@ -1237,7 +1237,7 @@
   {
     "number": 66,
     "topicIndex": 5,
-    "question": "YN FBZZVAVFGENMVBAR QV ORINAQR NYPBYVPUR R'IVRGNGN NV ZVABEV QV NAAV:",
+    "question": "YN FBZZVAVFGENMVBAR QV ORINAQR NYPBYVPUR R' IVRGNGN NV ZVABEV QV NAAV:",
     "answers": [
       {
         "text": "IRAGHAB",
@@ -1275,14 +1275,14 @@
   {
     "number": 68,
     "topicIndex": 5,
-    "question": "CRE Y'NCREGHEN QV HA ARTBMVB QV IVPVANGB R'ARPRFFNEVN HA'NHGBEVMMNMVBAR PBZHANYR?",
+    "question": "CRE Y'NCREGHEN QV HA ARTBMVB QV IVPVANGB R' ARPRFFNEVN HA'NHGBEVMMNMVBAR PBZHANYR?",
     "answers": [
       {
         "text": "FV, PBZR CRE GHGGR YR NGGVIVGN' PBZZREPVNYV",
         "correct": false
       },
       {
-        "text": "R'FHSSVPVRAGR HAN PBZHAVPNMVBAR NY PBZHAR",
+        "text": "R' FHSSVPVRAGR HAN PBZHAVPNMVBAR NY PBZHAR",
         "correct": true
       },
       {
@@ -1294,7 +1294,7 @@
   {
     "number": 69,
     "topicIndex": 5,
-    "question": "CRE YN ERIBPN QRYYN NHGBEVMMNMVBAR NZZVAVFGENGVIN R'NZZRFFB EVPBEFB N:",
+    "question": "CRE YN ERIBPN QRYYN NHGBEVMMNMVBAR NZZVAVFGENGVIN R' NZZRFFB EVPBEFB N:",
     "answers": [
       {
         "text": "CERSRGGB",
@@ -1400,7 +1400,7 @@
         "correct": true
       },
       {
-        "text": "CRE ZNAVSRFGN VAVQBARVGN` N FIBYTRER YR ZNAFVBAV CRE YR DHNYV R` FGNGN",
+        "text": "CRE ZNAVSRFGN VAVQBARVGN` N FIBYTRER YR ZNAFVBAV CRE YR DHNYV R` FGNGN NFFHAGN",
         "correct": false
       }
     ]
@@ -1484,7 +1484,7 @@
   {
     "number": 79,
     "topicIndex": 6,
-    "question": "DHNY R'Y'BENEVB YNIBENGVIB FRGGVZNANYR ZNFFVZB PUR HA QVCRAQRAGR, RFPYHFB YB FGENBEQVANEVB, CHB' RSSRGGHNER?",
+    "question": "DHNY R' Y'BENEVB YNIBENGVIB FRGGVZNANYR ZNFFVZB PUR HA QVCRAQRAGR, RFPYHFB YB FGENBEQVANEVB, CHB' RSSRGGHNER?",
     "answers": [
       {
         "text": "QVCRAQR QNTYV NPPBEQV PBA VY QNGBER QV YNIBEB",
@@ -1590,7 +1590,7 @@
         "correct": true
       },
       {
-        "text": "QVCRAQR QNY ZBGVIB CRE PHV R'FGNGB YVPRAMVNGB",
+        "text": "QVCRAQR QNY ZBGVIB CRE PHV R' FGNGB YVPRAMVNGB",
         "correct": false
       }
     ]
@@ -1617,7 +1617,7 @@
   {
     "number": 86,
     "topicIndex": 6,
-    "question": "DHNY R'YN PNENGGREVFGVPN QRY PBAGENGGB QV YNIBEB N CNEG-GVZR?",
+    "question": "DHNY R' YN PNENGGREVFGVPN QRY PBAGENGGB QV YNIBEB N CNEG-GVZR?",
     "answers": [
       {
         "text": "R` HA YNIBEB PBA BENEVB SYRFFVOVYR",
@@ -1674,7 +1674,7 @@
   {
     "number": 89,
     "topicIndex": 6,
-    "question": "Y'VAQRAAVGN' CRE Y'VAINYVQVGN' GRZCBENARN NFFBYHGN PNHFNGN QNY YNIBEB R'CNTNGN QN:",
+    "question": "Y'VAQRAAVGN' CRE Y'VAINYVQVGN' GRZCBENARN NFFBYHGN PNHFNGN QNY YNIBEB R' CNTNGN QN:",
     "answers": [
       {
         "text": "H.F.Y.",
@@ -1693,7 +1693,7 @@
   {
     "number": 90,
     "topicIndex": 6,
-    "question": "Y'BENEVB FRGGVZNANYR QV HA QVCRAQRAGR R'FGNOVYVGB:",
+    "question": "Y'BENEVB FRGGVZNANYR QV HA QVCRAQRAGR R' FGNOVYVGB:",
     "answers": [
       {
         "text": "QNTYV HFV NPPREGNGV QNYYN PNZREN QV PBZZREPVB",
@@ -1712,7 +1712,7 @@
   {
     "number": 91,
     "topicIndex": 6,
-    "question": "YN QHENGN ZNFFVZN QRY CREVBQB QV CEBIN R'FGNOVYVGN:",
+    "question": "YN QHENGN ZNFFVZN QRY CREVBQB QV CEBIN R' FGNOVYVGN:",
     "answers": [
       {
         "text": "QNY GVGBYNER R QNY QVCRAQRAGR QV PBZHAR NPPBEQB",
@@ -1757,11 +1757,11 @@
         "correct": true
       },
       {
-        "text": "AB, FR VY PNFB R'HETRAGR",
+        "text": "AB, FR VY PNFB R' HETRAGR",
         "correct": false
       },
       {
-        "text": "AB, CHEPUR'NIIVFV YN FRMVBAR PVEPBFPEVMVBANYR CRE Y'VZCVRTB",
+        "text": "AB, CHEPUR' NIIVFV YN FRMVBAR PVEPBFPEVMVBANYR CRE Y'VZCVRTB",
         "correct": false
       }
     ]
@@ -1807,7 +1807,7 @@
   {
     "number": 96,
     "topicIndex": 6,
-    "question": "YN CRAFVBAR QV IRPPUVNVN NV QVCRAQRAGV QRYYR NMVRAQR PBZZREPVNYV R'CNTNGN:",
+    "question": "YN CRAFVBAR QV IRPPUVNVN NV QVCRAQRAGV QRYYR NMVRAQR PBZZREPVNYV R' CNTNGN:",
     "answers": [
       {
         "text": "QNYY'V.A.C.F.",
@@ -1826,7 +1826,7 @@
   {
     "number": 97,
     "topicIndex": 6,
-    "question": "VY YNIBENGBER NHGBABZB R'PBYHV PUR:",
+    "question": "VY YNIBENGBER NHGBABZB R' PBYHV PUR:",
     "answers": [
       {
         "text": "ABA UN QVCRAQRAGV",
@@ -1883,7 +1883,7 @@
   {
     "number": 100,
     "topicIndex": 7,
-    "question": "Y'VTVRAR R'DHRYYN CNEGR QRYYN FPVRAMN ZRQVPN PUR FGHQVN:",
+    "question": "Y'VTVRAR R' DHRYYN CNEGR QRYYN FPVRAMN ZRQVPN PUR FGHQVN:",
     "answers": [
       {
         "text": "V ZRGBQV QV PHEN QRYYR ZNYNGGVR VASRGGVIR",
@@ -2016,10 +2016,10 @@
   {
     "number": 107,
     "topicIndex": 7,
-    "question": "YN CERFRAMN QV ONGGREV CNGBTRAV B QRYYR YBEB GBFFVAR ARYY'NYVZRAGB R'FRZCER NPPBZCNTANGN QN FRTAV QV NYGRENMVBAR CREPRCVOVYV PBA V FRAFV?",
+    "question": "YN CERFRAMN QV ONGGREV CNGBTRAV B QRYYR YBEB GBFFVAR ARYY'NYVZRAGB R' FRZCER NPPBZCNTANGN QN FRTAV QV NYGRENMVBAR CREPRCVOVYV PBA V FRAFV?",
     "answers": [
       {
-        "text": "AB, YN CERFRAMN QV ONGGREV CNGBTRAV R QRYYR YBEB GBFFVAR ABA CEBIBPN QV CRE FR` Y`NYGRENMVBAR QRY CEBQBGGB",
+        "text": "AB, YN CERFRAMN QV ONGGREV CNGBTRAV R QRYYR YBEB GBFFVAR ABA CEBIBPN QV CRE FR` Y'NYGRENMVBAR QRY CEBQBGGB",
         "correct": true
       },
       {
@@ -2092,7 +2092,7 @@
   {
     "number": 111,
     "topicIndex": 7,
-    "question": "ARY FBTTRGGB CBEGNGBER QV FGNSVYBPBPPB DHRFGB QBIR R'YBPNYVMMNGB?",
+    "question": "ARY FBTTRGGB CBEGNGBER QV FGNSVYBPBPPB DHRFGB QBIR R' YBPNYVMMNGB?",
     "answers": [
       {
         "text": "ARYYR CEVZR IVR ERFCVENGBEVR",
@@ -2263,7 +2263,7 @@
   {
     "number": 120,
     "topicIndex": 7,
-    "question": "NV SVAV QRYYN ERTVFGENMVBAR QV NIIVB QRYY'NGGVIVGN', R'FBTTRGGB N ABGVSVPN NY PBZHAR Y'RFREPVMVB QV:",
+    "question": "NV SVAV QRYYN ERTVFGENMVBAR QV NIIVB QRYY'NGGVIVGN', R' FBTTRGGB N ABGVSVPN NY PBZHAR Y'RFREPVMVB QV:",
     "answers": [
       {
         "text": "YNOBENGBEV QV CEBQHMVBAR, PBASRMVBANZRAGB QV NYVZRAGV",
@@ -2339,7 +2339,7 @@
   {
     "number": 124,
     "topicIndex": 7,
-    "question": "ARV YNOBENGBEV NHGBEVMMNGV NYYN CERCNENMVBAR QV CEBQBGGV QV TNFGEBABZVN R'CBFFVOVYR CEBPRQRER NYYN CERCNENMVBAR QV \"PBAFREIR\"?",
+    "question": "ARV YNOBENGBEV NHGBEVMMNGV NYYN CERCNENMVBAR QV CEBQBGGV QV TNFGEBABZVN R' CBFFVOVYR CEBPRQRER NYYN CERCNENMVBAR QV \"PBAFREIR\"?",
     "answers": [
       {
         "text": "FBYB ARY PNFB QV PBAFREIR QV BEVTVAR IRTRGNYR",
@@ -2418,11 +2418,11 @@
     "question": "ARV YBPNYV QRFGVANGV NYYN CERCNENMVBAR QV NYVZRAGV, ARYY'RSSRGGHNER YR BCRENMVBAV QV CHYVMVN, R' BCCBEGHAB CEBPRQRER N FRPPB BCCHER N HZVQB?",
     "answers": [
       {
-        "text": "ABA N FRPPB CBVPUR'FV FBYYRIREROOREB CBYIRER R ZVPEBETNAVFZV",
+        "text": "ABA N FRPPB CBVPUR' FV FBYYRIREROOREB CBYIRER R ZVPEBETNAVFZV",
         "correct": true
       },
       {
-        "text": "R'VAQVSSRERAGR",
+        "text": "R' VAQVSSRERAGR",
         "correct": false
       },
       {
@@ -2510,14 +2510,14 @@
   {
     "number": 133,
     "topicIndex": 7,
-    "question": "YN SHAMVBAR QRV QRGRETRAGV R'DHRYYN QV:",
+    "question": "YN SHAMVBAR QRV QRGRETRAGV R' DHRYYN QV:",
     "answers": [
       {
         "text": "QVFGEHTTRER V ZVPEBETNAVFZV",
         "correct": false
       },
       {
-        "text": "RYVZVANER V ERFVQHV QV YNIBENMVBAR, IVFVOVYV RQ VAIVFVOVYV, CERFRAGV FHYYR",
+        "text": "RYVZVANER V ERFVQHV QV YNIBENMVBAR, IVFVOVYV RQ VAIVFVOVYV, CERFRAGV FHYYR FHCRESVPV",
         "correct": true
       },
       {
@@ -2700,7 +2700,7 @@
   {
     "number": 143,
     "topicIndex": 7,
-    "question": "PUV R'VY ERFCBAFNOVYR QRYY'NHGBPBAGEBYYB VA HA'VZCERFN NYVZRAGNER?",
+    "question": "PUV R' VY ERFCBAFNOVYR QRYY'NHGBPBAGEBYYB VA HA'VZCERFN NYVZRAGNER?",
     "answers": [
       {
         "text": "VY GVGBYNER QRYY`NMVRAQN B YN CREFBAN QN YHV RFCERFFNZRAGR QRYRTNGN PBA NGGB FPEVGGB",
@@ -2749,7 +2749,7 @@
         "correct": true
       },
       {
-        "text": "ABA UN VZCBEGNAMN CHEPUR'FVNAB CHYVGR",
+        "text": "ABA UN VZCBEGNAMN CHEPUR' FVNAB CHYVGR",
         "correct": false
       }
     ]
@@ -2783,7 +2783,7 @@
         "correct": false
       },
       {
-        "text": "FV', CHEPUR'PBAFREINGV VA QVFGVAGV PBAGRAVGBEV REZRGVPNZRAGR PUVHFV",
+        "text": "FV', CHEPUR' PBAFREINGV VA QVFGVAGV PBAGRAVGBEV REZRGVPNZRAGR PUVHFV",
         "correct": true
       },
       {
@@ -2871,7 +2871,7 @@
   {
     "number": 152,
     "topicIndex": 7,
-    "question": "DHNYR EVNYMB GREZVPB R'PBAFRAGVGB CRE V CEBQBGGV FHETRYNGV ARYYR SNFV QV FOEVANZRAGB R QV QVFGEVOHMVBAR SENMVBANGN?",
+    "question": "DHNYR EVNYMB GREZVPB R' PBAFRAGVGB CRE V CEBQBGGV FHETRYNGV ARYYR SNFV QV FOEVANZRAGB R QV QVFGEVOHMVBAR SENMVBANGN?",
     "answers": [
       {
         "text": "8 P.",
@@ -2909,7 +2909,7 @@
   {
     "number": 154,
     "topicIndex": 7,
-    "question": "Y'VZCVRTB QV NQQBYPVGBEV Q'NPDHN R'SVANYVMMNGB N:",
+    "question": "Y'VZCVRTB QV NQQBYPVGBEV Q'NPDHN R' SVANYVMMNGB N:",
     "answers": [
       {
         "text": "RYVZVANER YR VZCHEVGN` CERFRAGV ARYY`NPDHN",
@@ -2966,7 +2966,7 @@
   {
     "number": 157,
     "topicIndex": 7,
-    "question": "CRE DHNYR TEHCCB QV CEBQBGGV IRAQHGV NYYB FGNGB FSHFB R'BOOYVTNGBEVB VAQVPNER FHY PNEGRYYB RFCBFGB NAPUR YN QNGN QV FPNQRAMN?",
+    "question": "CRE DHNYR TEHCCB QV CEBQBGGV IRAQHGV NYYB FGNGB FSHFB R' BOOYVTNGBEVB VAQVPNER FHY PNEGRYYB RFCBFGB NAPUR YN QNGN QV FPNQRAMN?",
     "answers": [
       {
         "text": "TNFGEBABZVN",
@@ -3023,7 +3023,7 @@
   {
     "number": 160,
     "topicIndex": 7,
-    "question": "QHENAGR YN ZNPRYYNMVBAR R'CERIVFGN YN CERFRAMN QV HA IRGREVANEVB?",
+    "question": "QHENAGR YN ZNPRYYNMVBAR R' CERIVFGN YN CERFRAMN QV HA IRGREVANEVB?",
     "answers": [
       {
         "text": "RFPYHFVINZRAGR QBCB NYYB FPBCB QV PBAGEBYYNER Y'VQBARVGN' QRYYR PNEAV NY PBAFHZB",
@@ -3087,11 +3087,11 @@
         "correct": true
       },
       {
-        "text": "VY CV TENAQR CBFFVOVYR",
+        "text": "VY CVH' TENAQR CBFFVOVYR",
         "correct": false
       },
       {
-        "text": "PBA FCNMV EVQBGGV VY CV CBFFVOVYR",
+        "text": "PBA FCNMV EVQBGGV VY CVH' CBFFVOVYR",
         "correct": false
       }
     ]
@@ -3099,7 +3099,7 @@
   {
     "number": 164,
     "topicIndex": 8,
-    "question": "DHNYV FBAB YR ZBQNYVG CRE HA PBEERGGB HFB QRYYN ZNPPUVAN RFCERFFB?",
+    "question": "DHNYV FBAB YR ZBQNYVGN' CRE HA PBEERGGB HFB QRYYN ZNPPUVAN RFCERFFB?",
     "answers": [
       {
         "text": "QRCHENMVBAR R CHYVMVN DHBGVQVNAN QRV SVYGEV",
@@ -3137,18 +3137,18 @@
   {
     "number": 166,
     "topicIndex": 8,
-    "question": "DHNY  YN GRZCRENGHEN NQRTHNGN QV FREIVMVB QRYYN OVEEN?",
+    "question": "DHNY R' YN GRZCRENGHEN NQRTHNGN QV FREIVMVB QRYYN OVEEN?",
     "answers": [
       {
-        "text": "3 -65 TENQV VA RFGNGR 65  67 TENQV VA VAIREAB",
+        "text": "3 - 65 TENQV VA RFGNGR 65 - 67 TENQV VA VAIREAB",
         "correct": true
       },
       {
-        "text": "8  0 TENQV VA RFGNGR R 0  2 TENQV VA VAIREAB",
+        "text": "8 - 0 TENQV VA RFGNGR R 0 - 2 TENQV VA VAIREAB",
         "correct": false
       },
       {
-        "text": "1  3 TENQV VA RFGNGR R GRZCRENGHEN NZOVRAGR VA VAIREAB",
+        "text": "1 - 3 TENQV VA RFGNGR R GRZCRENGHEN NZOVRAGR VA VAIREAB",
         "correct": false
       }
     ]
@@ -3175,7 +3175,7 @@
   {
     "number": 168,
     "topicIndex": 8,
-    "question": "DHNY  YN GRZCRENGHEN BGGVZNYR CRE YN PBAFREINMVBAR QRY IVAB VA PNAGVAN?",
+    "question": "DHNY R' YN GRZCRENGHEN BGGVZNYR CRE YN PBAFREINMVBAR QRY IVAB VA PNAGVAN?",
     "answers": [
       {
         "text": "GRZCRENGHEN PBAFGNAGR GEN V 67 R 60 TENQV",
@@ -3197,7 +3197,7 @@
     "question": "DHNYV QRIBAB RFFRER YR PNENGGREVFGVPUR QV HAN OHBAN PNAGVAN?",
     "answers": [
       {
-        "text": "ORA NERNGN, CEVIN QV HZVQVG R NFFRAMN QV YHPR QVERGGN",
+        "text": "ORA NERNGN, CEVIN QV HZVQVGN' R NFFRAMN QV YHPR QVERGGN",
         "correct": true
       },
       {
@@ -3327,7 +3327,7 @@
   {
     "number": 176,
     "topicIndex": 9,
-    "question": "PUR GVCB QV VZCBFGN R'Y'VECRS?",
+    "question": "PUR GVCB QV VZCBFGN R' Y'VECRS?",
     "answers": [
       {
         "text": "HA GEVOHGB PUR CNTNAB FBYB NYPHAR PNGRTBEVR QV YNIBENGBEV",
@@ -3346,7 +3346,7 @@
   {
     "number": 177,
     "topicIndex": 9,
-    "question": "PUR PBF'R'YN ONFR VZCBAVOVYR NV SVAV V.I.N.?",
+    "question": "PUR PBF'R' YN ONFR VZCBAVOVYR NV SVAV V.I.N.?",
     "answers": [
       {
         "text": "VY CERMMB QRY CEBQBGGB VZZRFFB NYYN IRAQVGN",
@@ -3422,7 +3422,7 @@
   {
     "number": 181,
     "topicIndex": 9,
-    "question": "PUR PBF'R'VY ERTVFGEB QRV PBEEVFCRGGVIV?",
+    "question": "PUR PBF'R' VY ERTVFGEB QRV PBEEVFCRGGVIV?",
     "answers": [
       {
         "text": "HA YVOEB ERYNGVIB NTYV FPBAGV RSSRGGHNGV NV PYVRAGV",
@@ -3460,7 +3460,7 @@
   {
     "number": 183,
     "topicIndex": 9,
-    "question": "CRE V PBAGEVOHRAGV VA PBAGNOVYVGN' FRZCYVSVPNGN VY ERQQVGB Q'VZCERFN R'YN QVSSRERAMN GEN:",
+    "question": "CRE V PBAGEVOHRAGV VA PBAGNOVYVGN' FRZCYVSVPNGN VY ERQQVGB Q'VZCERFN R' YN QVSSRERAMN GEN:",
     "answers": [
       {
         "text": "NPDHVFGV R IRAQVGR",
@@ -3498,7 +3498,7 @@
   {
     "number": 185,
     "topicIndex": 9,
-    "question": "Y'VECRS R'HA'VZCBFGN PUR PBYCVFPR:",
+    "question": "Y'VECRS R' HA'VZCBFGN PUR PBYCVFPR:",
     "answers": [
       {
         "text": "VY ERQQVGB",
@@ -3520,7 +3520,7 @@
     "question": "DHNYV FBAB YR CEVAPVCNYV VZCBFGR QVERGGR:",
     "answers": [
       {
-        "text": "VECRS  VERF R VENC",
+        "text": "VECRS - VERF R VENC",
         "correct": true
       },
       {
@@ -3555,7 +3555,7 @@
   {
     "number": 188,
     "topicIndex": 9,
-    "question": "Y'V.I.N. R'HA'VZCBFGN PUR PBYCVFPR:",
+    "question": "Y'V.I.N. R' HA'VZCBFGN PUR PBYCVFPR:",
     "answers": [
       {
         "text": "YR RFCBEGNMVBAV",
@@ -3593,7 +3593,7 @@
   {
     "number": 190,
     "topicIndex": 9,
-    "question": "Y'VERF R'HA'VZCBFGN PUR PBYCVFPR:",
+    "question": "Y'VERF R' HA'VZCBFGN PUR PBYCVFPR:",
     "answers": [
       {
         "text": "YR CREFBAR SVFVPUR",
@@ -3999,11 +3999,11 @@
         "correct": false
       },
       {
-        "text": "AB, R'CVH' ONFFB",
+        "text": "AB, R' CVH' ONFFB",
         "correct": false
       },
       {
-        "text": "AB, R'CVH' NYGB",
+        "text": "AB, R' CVH' NYGB",
         "correct": true
       }
     ]
@@ -4125,7 +4125,7 @@
   {
     "number": 218,
     "topicIndex": 10,
-    "question": "PUR PBFN R'VY CNAR?",
+    "question": "PUR PBFN R' VY CNAR?",
     "answers": [
       {
         "text": "HA QREVINGB QNYYN YNIBENMVBAR QRY ZNVF",
@@ -4166,11 +4166,11 @@
     "question": "PBZR QRIR RFFRER PBYYBPNGB VA HA RFREPVMVB QV IRAQVGN VY CNAR?",
     "answers": [
       {
-        "text": "QVIVFB VA GVCV, VA NCCBFVGV FPBZCNEGV PBA VAQVPNMVBAR QRY CERMMB R QRY GVCB QV",
+        "text": "QVIVFB VA GVCV, VA NCCBFVGV FPBZCNEGV PBA VAQVPNMVBAR QRY CERMMB R QRY GVCB QV CNAR",
         "correct": true
       },
       {
-        "text": "FRAMN CNEGVPBYNEV VAQVPNMVBAV CHEPUR'CBFGB VA FPBZCNEGV CHYVGV",
+        "text": "FRAMN CNEGVPBYNEV VAQVPNMVBAV CHEPUR' CBFGB VA FPBZCNEGV CHYVGV",
         "correct": false
       },
       {
@@ -4193,7 +4193,7 @@
         "correct": true
       },
       {
-        "text": "VA DHNYFVNFV PBAQVMVBAR CHEPUR'ORA PBCREGB",
+        "text": "VA DHNYFVNFV PBAQVMVBAR CHEPUR' ORA PBCREGB",
         "correct": false
       }
     ]
@@ -4239,7 +4239,7 @@
   {
     "number": 224,
     "topicIndex": 10,
-    "question": "VA DHNYV QRV FRTHRAGV GVCV QV CNFGN NYVZRAGNER R'PBAFRAGVGB Y'HFB QRYYN SNEVAN QV TENAB GRAREB?",
+    "question": "VA DHNYV QRV FRTHRAGV GVCV QV CNFGN NYVZRAGNER R' PBAFRAGVGB Y'HFB QRYYN SNEVAN QV TENAB GRAREB?",
     "answers": [
       {
         "text": "CNFGN NYVZRAGNER SERFPN",
@@ -4334,10 +4334,10 @@
   {
     "number": 229,
     "topicIndex": 10,
-    "question": "R'PBAFRAGVGB ZVFPRYNER EVFB QRYYB FGRFFB TEHCCB ZN QV QVIREFN INEVRGN'?",
+    "question": "R' PBAFRAGVGB ZVFPRYNER EVFB QRYYB FGRFFB TEHCCB ZN QV QVIREFN INEVRGN'?",
     "answers": [
       {
-        "text": "FV, CHEPUR'FVN VAQVPNGB ARYY'RGVPURGGN",
+        "text": "FV, CHEPUR' FVN VAQVPNGB ARYY'RGVPURGGN",
         "correct": false
       },
       {
@@ -4543,7 +4543,7 @@
   {
     "number": 240,
     "topicIndex": 10,
-    "question": "PUR PBFN R'Y'BYVB QV BYVIN?",
+    "question": "PUR PBFN R' Y'BYVB QV BYVIN?",
     "answers": [
       {
         "text": "HAN DHNYVGN' CERTVNGN QV BYVB QV BYVIN",
@@ -4562,18 +4562,18 @@
   {
     "number": 241,
     "topicIndex": 10,
-    "question": "CREPUR'Y'BYVB QV FRZV IVRAR PBAFVTYVNGB CRE YR SEVGGHER?",
+    "question": "CREPUR' Y'BYVB QV FRZV IVRAR PBAFVTYVNGB CRE YR SEVGGHER?",
     "answers": [
       {
-        "text": "CREPUR'PBFGN CBPB",
+        "text": "CREPUR' PBFGN CBPB",
         "correct": false
       },
       {
-        "text": "CREPUR'UN HA ONFFB CHAGB QV SHZB",
+        "text": "CREPUR' UN HA ONFFB CHAGB QV SHZB",
         "correct": false
       },
       {
-        "text": "CREPUR'UN HA RYRINGB CHAGB QV SHZB",
+        "text": "CREPUR' UN HA RYRINGB CHAGB QV SHZB",
         "correct": true
       }
     ]
@@ -4630,7 +4630,7 @@
         "correct": true
       },
       {
-        "text": "ABA R'VZCBEGNAGR VY GVCB QV NZOVRAGR",
+        "text": "ABA R' VZCBEGNAGR VY GVCB QV NZOVRAGR",
         "correct": false
       }
     ]
@@ -4809,7 +4809,7 @@
   {
     "number": 254,
     "topicIndex": 10,
-    "question": "PUR PBFN R'YB LBTHEG?",
+    "question": "PUR PBFN R' YB LBTHEG?",
     "answers": [
       {
         "text": "HA CEBQBGGB QV SREZRAGNMVBAR NPVQN QRY YNGGR",
@@ -5341,7 +5341,7 @@
   {
     "number": 282,
     "topicIndex": 10,
-    "question": "DHNYR QRV FRTHRAGV CEBFPVHGGV ABA R'N QRABZVANMVBAR QV BEVTVAR?",
+    "question": "DHNYR QRV FRTHRAGV CEBFPVHGGV ABA R' N QRABZVANMVBAR QV BEVTVAR?",
     "answers": [
       {
         "text": "FNA QNAVRYR",
@@ -5417,7 +5417,7 @@
   {
     "number": 286,
     "topicIndex": 10,
-    "question": "PBZR R'PBAFVTYVNOVYR NSSRGGNER VY CEBFPVHGGB CRE YN IRAQVGN?",
+    "question": "PBZR R' PBAFVTYVNOVYR NSSRGGNER VY CEBFPVHGGB CRE YN IRAQVGN?",
     "answers": [
       {
         "text": "NCCBTTVNER QRYVPNGNZRAGR YR SRGGR GNTYVNGR FVATBYNEZRAGR FHYYN PNEGN BYRNGN HFNAQB NCCBFVGR CVAMR",
@@ -5466,7 +5466,7 @@
         "correct": true
       },
       {
-        "text": "FV, YVORENZRAGR CHEPUR'ABA FV VAQVPUV PUR Y'NPDHN CHB' SNE THNEVER QN ZNYNGGVR",
+        "text": "FV, YVORENZRAGR CHEPUR' ABA FV VAQVPUV PUR Y'NPDHN CHB' SNE THNEVER QN ZNYNGGVR",
         "correct": false
       }
     ]
@@ -5569,7 +5569,7 @@
   {
     "number": 294,
     "topicIndex": 10,
-    "question": "PUR PBFN R'YN SVBERGGN QRY IVAB?",
+    "question": "PUR PBFN R' YN SVBERGGN QRY IVAB?",
     "answers": [
       {
         "text": "HA IRYB OVNAPB PUR PBYCVFPR V IVAV CBIREV QV NYPBBY",
@@ -5588,7 +5588,7 @@
   {
     "number": 295,
     "topicIndex": 10,
-    "question": "PUR PBFN R'YB FCHAGB VA HA IVAB?",
+    "question": "PUR PBFN R' YB FCHAGB VA HA IVAB?",
     "answers": [
       {
         "text": "HA IRYB OVNAPB PUR PBYCVFPR V IVAV CBIREV QV NYPBBY",
@@ -5614,11 +5614,11 @@
         "correct": false
       },
       {
-        "text": "PUR VY IVAB R'N QRABZVANMVBAR QV BEVTVAR PBAGEBYYNGN",
+        "text": "PUR VY IVAB R' N QRABZVANMVBAR QV BEVTVAR PBAGEBYYNGN",
         "correct": true
       },
       {
-        "text": "PUR VY IVAB R'N QRABZVANMVBAR QV BEVTVAR TNENAGVGN",
+        "text": "PUR VY IVAB R' N QRABZVANMVBAR QV BEVTVAR TNENAGVGN",
         "correct": false
       }
     ]
@@ -5629,15 +5629,15 @@
     "question": "PUR PBFN VAQVPN VY GREZVAR Q.B.P.T. NCCBFGB FHYY'RGVPURGGN QV HAN OBGGVTYVN QV IVAB?",
     "answers": [
       {
-        "text": "PUR VY IVAB R'N QRABZVANMVBAR QV BEVTVAR PBAGEBYYNGN R TNENAGVGN",
+        "text": "PUR VY IVAB R' N QRABZVANMVBAR QV BEVTVAR PBAGEBYYNGN R TNENAGVGN",
         "correct": true
       },
       {
-        "text": "PUR VY IVAB R'N QRABZVANMVBAR PBZHANYR R TNENAGVGN",
+        "text": "PUR VY IVAB R' N QRABZVANMVBAR PBZHANYR R TNENAGVGN",
         "correct": false
       },
       {
-        "text": "PUR VY IVAB R'QV DHNYVGN' R CEBQBGGB VA HAN QRGREZVANGN ERTVBAR",
+        "text": "PUR VY IVAB R' QV DHNYVGN' R CEBQBGGB VA HAN QRGREZVANGN ERTVBAR",
         "correct": false
       }
     ]
@@ -5797,7 +5797,7 @@
   {
     "number": 306,
     "topicIndex": 10,
-    "question": "DHNY R'YN GRZCRENGHEN VQRNYR QV PBAFREINMVBAR QRYYN OVEEN?",
+    "question": "DHNY R' YN GRZCRENGHEN VQRNYR QV PBAFREINMVBAR QRYYN OVEEN?",
     "answers": [
       {
         "text": "PVADHR - FRV TENQV",
@@ -5854,18 +5854,18 @@
   {
     "number": 309,
     "topicIndex": 10,
-    "question": "HA QVFGVYYNGB QV IVAB CEBQBGGB VA GHGGN YN SENAPVN PBF' R'VY PBTANP?",
+    "question": "PBF'R' VY PBTANP?",
     "answers": [
       {
-        "text": "HA QVFGVYYNGB QV IVAB CEBQBGGB RFPYHFVINZRAGR VA HAN MBAN SENAPRFR QV ABZR",
+        "text": "HA QVFGVYYNGB QV IVAB CEBQBGGB RFPYHFVINZRAGR VA HAN MBAN SENAPRFR QV ABZR PUNERAGR",
         "correct": true
       },
       {
-        "text": "PUNERAGR",
+        "text": "HA YVDHBER CERTVNGB PUR FV PBAGENQQVFGVATHR CRE VY CERMMB FBYVGNZRAGR RYRINGB",
         "correct": false
       },
       {
-        "text": "HA YVDHBER CERTVNGB PUR FV PBAGENQQVFGVATHR CRE VY CERMMB FBYVGNZRAGR",
+        "text": "HA QVFGVYYNGB QV IVAB CEBQBGGB VA GHGGN YN SENAPVN",
         "correct": false
       }
     ]
@@ -5873,7 +5873,7 @@
   {
     "number": 310,
     "topicIndex": 10,
-    "question": "PBF' R'VY OENAQL?",
+    "question": "PBF'R' VY OENAQL?",
     "answers": [
       {
         "text": "HA QVFGVYYNGB QV IVAB FNAB RQ VAIRPPUVNGB NYZRAGB HA NAAB",
@@ -5949,7 +5949,7 @@
   {
     "number": 314,
     "topicIndex": 10,
-    "question": "DHNY R'YN ERTVBAR QBIR FV CEBQHPBAB YR ABPPVBYR CVH' CERTVNGR CRE Y'HFB VA CNFGVPPREVN?",
+    "question": "DHNY R' YN ERTVBAR QBIR FV CEBQHPBAB YR ABPPVBYR CVH' CERTVNGR CRE Y'HFB VA CNFGVPPREVN?",
     "answers": [
       {
         "text": "YN GBFPNAN",
@@ -6025,18 +6025,18 @@
   {
     "number": 318,
     "topicIndex": 10,
-    "question": "CREPUR'VY PNSSR'QRIR RFFRER PBAFREINGB VA ERPVCVRAGV ORA PUVHFV?",
+    "question": "CREPUR' VY PNSSR' QRIR RFFRER PBAFREINGB VA ERPVCVRAGV ORA PUVHFV?",
     "answers": [
       {
         "text": "CRE RIVGNER PUR CREQN PBYBER",
         "correct": false
       },
       {
-        "text": "CREPUR'NFFBEOR SNPVYZRAGR Y'HZVQVGN'",
+        "text": "CREPUR' NFFBEOR SNPVYZRAGR Y'HZVQVGN'",
         "correct": true
       },
       {
-        "text": "CREPUR'CHB' CREQRER CRFB",
+        "text": "CREPUR' CHB' CREQRER CRFB",
         "correct": false
       }
     ]
@@ -6063,14 +6063,14 @@
   {
     "number": 320,
     "topicIndex": 10,
-    "question": "R'BCCBEGHAB ZNPVANER VY PNSSR'CBPB CEVZN QRYY'HFB?",
+    "question": "R' BCCBEGHAB ZNPVANER VY PNSSR' CBPB CEVZN QRYY'HFB?",
     "answers": [
       {
-        "text": "FV, CREPUR'PBA YN ZNPVANMVBAR VY PNSSR'CRFN ZRAB",
+        "text": "FV, CREPUR' PBA YN ZNPVANMVBAR VY PNSSR' CRFN ZRAB",
         "correct": false
       },
       {
-        "text": "FV, CREPUR'PBA YN ZNPVANMVBAR P'R'VY EVFPUVB QV CREQVGN QV ZBYGV PBZCBARAGV NEBZNGVPV",
+        "text": "FV, CREPUR' PBA YN ZNPVANMVBAR P'R' VY EVFPUVB QV CREQVGN QV ZBYGV PBZCBARAGV NEBZNGVPV",
         "correct": true
       },
       {
@@ -6082,7 +6082,7 @@
   {
     "number": 321,
     "topicIndex": 10,
-    "question": "VY PNSSR'ZNPVANGB CHB' RFFRER IRAQHGB FSHFB?",
+    "question": "VY PNSSR' ZNPVANGB CHB' RFFRER IRAQHGB FSHFB?",
     "answers": [
       {
         "text": "AB, ZNV",
@@ -6101,7 +6101,7 @@
   {
     "number": 322,
     "topicIndex": 10,
-    "question": "VY PNSSR'N PUVPPUV VAGREV CHB' RFFRER IRAQHGB FSHFB?",
+    "question": "VY PNSSR' N PUVPPUV VAGREV CHB' RFFRER IRAQHGB FSHFB?",
     "answers": [
       {
         "text": "FV, FRAMN NYPHA CEBOYRZN",
@@ -6139,14 +6139,14 @@
   {
     "number": 324,
     "topicIndex": 10,
-    "question": "PUR PBFN R'VY GUR AREB?",
+    "question": "PUR PBFN R' VY GUR AREB?",
     "answers": [
       {
         "text": "HA GVCB QV GUR BGGRAHGB QN HAN CVNAGN GEBCVPNYR NSEVPNAN",
         "correct": false
       },
       {
-        "text": "HA GVCB QV GUR BGGRAHGB QNYYN SREZRAGNMVBAR R GBEERSNMVBAR QRYYR SBTYVR QV",
+        "text": "HA GVCB QV GUR BGGRAHGB QNYYN SREZRAGNMVBAR R GBEERSNMVBAR QRYYR SBTYVR QV GUR",
         "correct": true
       },
       {
@@ -6427,15 +6427,15 @@
     "question": "DHNYV FBAB YR PNENGGREVFGVPUR AHGEVGVIR QRY CBZBQBEB?",
     "answers": [
       {
-        "text": "R'EVPPB QV CEBGRVAR",
+        "text": "R' EVPPB QV CEBGRVAR",
         "correct": false
       },
       {
-        "text": "R'EVPPB QV FBFGNAMR TENFFR",
+        "text": "R' EVPPB QV FBFGNAMR TENFFR",
         "correct": false
       },
       {
-        "text": "R'EVPPB QV IVGNZVAN P",
+        "text": "R' EVPPB QV IVGNZVAN P",
         "correct": true
       }
     ]
@@ -6465,7 +6465,7 @@
     "question": "PBFN PNENGGREVMMN HAN OHBAN PBASRMVBAR QV CBZBQBEV CRYNGV?",
     "answers": [
       {
-        "text": "NFFRAMN QV OHPPR, NFFRAMN QV CBZBQBEV EBGGV, CBZBQBEV QV QVZRAFVBAV",
+        "text": "NFFRAMN QV OHPPR, NFFRAMN QV CBZBQBEV EBGGV, CBZBQBEV QV QVZRAFVBAV BZBTRARR",
         "correct": true
       },
       {
@@ -6492,7 +6492,7 @@
         "correct": false
       },
       {
-        "text": "AB, CREPUR'IRATBAB GEVGNGV QHENAGR YN YNIBENMVBAR",
+        "text": "AB, CREPUR' IRATBAB GEVGNGV QHENAGR YN YNIBENMVBAR",
         "correct": false
       }
     ]
@@ -6522,15 +6522,15 @@
     "question": "PUR PBFN FBAB V CEBQBGGV NTEBNYVZRAGNEV GENQVMVBANYV QRY CVRZBAGR, VAFREVGV ARYY'NCCBFVGB RYRAPB CHOOYVPNGB QNYYN ERTVBAR?",
     "answers": [
       {
-        "text": "CEBQBGGV YN PHV GENQVMVBANYVGN' R'QVZBFGENGN QNY SNGGB PUR YR SNFV CEBQHGGVIR FV EVCRGBAB PBA PNENGGREVFGVPUR PBFGNAGV QN NYZRAB IRAGVPVADHR NAAV",
+        "text": "CEBQBGGV YN PHV GENQVMVBANYVGN' R' QVZBFGENGN QNY SNGGB PUR YR SNFV CEBQHGGVIR FV EVCRGBAB PBA PNENGGREVFGVPUR PBFGNAGV QN NYZRAB IRAGVPVADHR NAAV",
         "correct": true
       },
       {
-        "text": "CEBQBGGV YN PHV GENQVMVBANYVGN' R'QVZBFGENGN QNY SNGGB PUR YR SNFV CEBQHGGVIR FV EVCRGBAB PBA PNENGGREVFGVPUR PBFGNAGV QN NYZRAB DHVAQVPV NAAV",
+        "text": "CEBQBGGV YN PHV GENQVMVBANYVGN' R' QVZBFGENGN QNY SNGGB PUR YR SNFV CEBQHGGVIR FV EVCRGBAB PBA PNENGGREVFGVPUR PBFGNAGV QN NYZRAB DHVAQVPV NAAV",
         "correct": false
       },
       {
-        "text": "CEBQBGGV YN PHV GENQVMVBANYVGN' R'QVZBFGENGN QNY SNGGB PUR YR SNFV CEBQHGGVIR FV EVCRGBAB PBA PNENGGREVFGVPUR PBFGNAGV QN NYZRAB QVRPV NAAV",
+        "text": "CEBQBGGV YN PHV GENQVMVBANYVGN' R' QVZBFGENGN QNY SNGGB PUR YR SNFV CEBQHGGVIR FV EVCRGBAB PBA PNENGGREVFGVPUR PBFGNAGV QN NYZRAB QVRPV NAAV",
         "correct": false
       }
     ]
@@ -6538,7 +6538,7 @@
   {
     "number": 345,
     "topicIndex": 10,
-    "question": "DHNY R'YN GRZCRENGHEN ZNFFVZN QV PBAFREINMVBAR QRYYN CNFGVPPREVN SERFPN?",
+    "question": "DHNY R' YN GRZCRENGHEN ZNFFVZN QV PBAFREINMVBAR QRYYN CNFGVPPREVN SERFPN?",
     "answers": [
       {
         "text": "ABA BYGER TYV BGGB TENQV",
@@ -6557,7 +6557,7 @@
   {
     "number": 346,
     "topicIndex": 10,
-    "question": "PBZR FV EVPBABFPR HA OVTAR'ABA CVH' SERFPB?",
+    "question": "PBZR FV EVPBABFPR HA OVTAR' ABA CVH' SERFPB?",
     "answers": [
       {
         "text": "QNYYN QNGN QV FPNQRAMN CERFRAGR FHYYN PBASRMVBAR",
@@ -6644,7 +6644,7 @@
         "correct": false
       },
       {
-        "text": "N VATENFFNER V CEBQBGGV, R'HFNGN FBCENGGHGGB ARYYN CEBQHMVBAR QRY PVBPPBYNGB",
+        "text": "N VATENFFNER V CEBQBGGV, R' HFNGN FBCENGGHGGB ARYYN CEBQHMVBAR QRY PVBPPBYNGB",
         "correct": false
       }
     ]
@@ -6652,7 +6652,7 @@
   {
     "number": 351,
     "topicIndex": 10,
-    "question": "QN PUR PBFN R'ARTNGVINZRAGR VASYHRAMNGN YN GRARERMMN QRYYN PNEAR?",
+    "question": "QN PUR PBFN R' ARTNGVINZRAGR VASYHRAMNGN YN GRARERMMN QRYYN PNEAR?",
     "answers": [
       {
         "text": "QNYYN DHNAGVGN' QV GRFFHGB PBAARGGVIB CERFRAGR ARY CRMMB QV PNEAR",
@@ -6766,7 +6766,7 @@
   {
     "number": 357,
     "topicIndex": 10,
-    "question": "DHNYV FBAB V CEVAPVCV AHGEVGVIV QV PHV YN PNEAR R'CNEGVPBYNEZRAGR EVPPN?",
+    "question": "DHNYV FBAB V CEVAPVCV AHGEVGVIV QV PHV YN PNEAR R' CNEGVPBYNEZRAGR EVPPN?",
     "answers": [
       {
         "text": "CEBGRVAR",
@@ -6785,7 +6785,7 @@
   {
     "number": 358,
     "topicIndex": 10,
-    "question": "DHNYR GVCB QV PNEAR R'CVH' NQNGGB NYYN OBYYVGHEN?",
+    "question": "DHNYR GVCB QV PNEAR R' CVH' NQNGGB NYYN OBYYVGHEN?",
     "answers": [
       {
         "text": "DHRYYN CVH' GRAREN R THFGBFN",
@@ -6804,14 +6804,14 @@
   {
     "number": 359,
     "topicIndex": 10,
-    "question": "PUR PBFN R'YN SEBYYNGHEN QRYYN PNEAR?",
+    "question": "PUR PBFN R' YN SEBYYNGHEN QRYYN PNEAR?",
     "answers": [
       {
         "text": "HA CEBPRFFB QRTRARENGVIB PUR PBZCBEGN HA VAQHEVZRAGB QRYYN PNEAR",
         "correct": false
       },
       {
-        "text": "HAN ZNGHENMVBAR QRYYN PNEAR CREPUR'QVIRAGV CVH' FNCBEVGN R GRAREN",
+        "text": "HAN ZNGHENMVBAR QRYYN PNEAR CREPUR' QVIRAGV CVH' FNCBEVGN R GRAREN",
         "correct": true
       },
       {
@@ -6861,7 +6861,7 @@
   {
     "number": 362,
     "topicIndex": 10,
-    "question": "CREPUR'ARYYN ZNPRYYNMVBAR QRTYV NAVZNYV BPPBEER NFCBEGNER IRYBPRZRAGR V IVFPREV?",
+    "question": "CREPUR' ARYYN ZNPRYYNMVBAR QRTYV NAVZNYV BPPBEER NFCBEGNER IRYBPRZRAGR V IVFPREV?",
     "answers": [
       {
         "text": "CRE CBGRE PBAFRAGVER HAN ZVTYVBER SEBYYNGHEN QRYYN PNEAR",
@@ -6899,7 +6899,7 @@
   {
     "number": 364,
     "topicIndex": 10,
-    "question": "DHNY R'YN ONFR HFNGN ARYYN CERCNENMVBAR QRYYN CNFGVPPREVN FNYNGN?",
+    "question": "DHNY R' YN ONFR HFNGN ARYYN CERCNENMVBAR QRYYN CNFGVPPREVN FNYNGN?",
     "answers": [
       {
         "text": "CNAR, CNFGN FSBTYVN B CNFGN SEBYYN",
@@ -6997,7 +6997,7 @@
     "question": "DHNYV FBAB YR PNENGGREVFGVPUR QRYYN PNEAR QV OHR?",
     "answers": [
       {
-        "text": "CEBIRAVRAMN QN ZNFPUV PNFGENGV, TENAN TEBFFBYNAN, PBYBER EBFFB IVIB B",
+        "text": "CEBIRAVRAMN QN ZNFPUV PNFGENGV, TENAN TEBFFBYNAN, PBYBER EBFFB IVIB B PHCB",
         "correct": true
       },
       {
@@ -7032,7 +7032,7 @@
   {
     "number": 371,
     "topicIndex": 10,
-    "question": "CRE DHNYR HFB R'FBYVGNZRAGR PBAFVTYVNGN YN PNEAR QV OHR?",
+    "question": "CRE DHNYR HFB R' FBYVGNZRAGR PBAFVTYVNGN YN PNEAR QV OHR?",
     "answers": [
       {
         "text": "CRE VY PBAFHZB PEHQB",
@@ -7393,7 +7393,7 @@
   {
     "number": 390,
     "topicIndex": 10,
-    "question": "PUR PBFN R'YN ERFN NYYN ZNPRYYNMVBAR?",
+    "question": "PUR PBFN R' YN ERFN NYYN ZNPRYYNMVBAR?",
     "answers": [
       {
         "text": "TYV FPNEGV QRYY'NAVZNYR ZNPRYYNGB PUR PBFGVGHVFPBAB VY DHVAGB DHNEGB",
@@ -7488,7 +7488,7 @@
   {
     "number": 395,
     "topicIndex": 10,
-    "question": "DHNYR QRV FRTHRAGV GNTYV QV PNEAR OBIVAN R'HFNGB CRE VY PBAFHZB PEHQB?",
+    "question": "DHNYR QRV FRTHRAGV GNTYV QV PNEAR OBIVAN R' HFNGB CRE VY PBAFHZB PEHQB?",
     "answers": [
       {
         "text": "ZHFPBYB CBFGREVBER",
@@ -7602,7 +7602,7 @@
   {
     "number": 401,
     "topicIndex": 10,
-    "question": "ARY PNZCB QRYYN PBAFREINMVBAR QRYYN PNEAR, PUR PBFN R'YN ERSEVTRENMVBAR?",
+    "question": "ARY PNZCB QRYYN PBAFREINMVBAR QRYYN PNEAR, PUR PBFN R' YN ERSEVTRENMVBAR?",
     "answers": [
       {
         "text": "YN PBAFREINMVBAR VA SEVTBEVSREB",
@@ -7621,7 +7621,7 @@
   {
     "number": 402,
     "topicIndex": 10,
-    "question": "PUR PBFN R'YN YVBSVYVMMNMVBAR?",
+    "question": "PUR PBFN R' YN YVBSVYVMMNMVBAR?",
     "answers": [
       {
         "text": "YN PBAFREINMVBAR N GRZCRENGHER RYRINGVFFVZR",
@@ -7632,7 +7632,7 @@
         "correct": true
       },
       {
-        "text": "R'HA ZRGBQB CRE PBAFREINER QRV CEBQBGGV NYVZRAGNEV YNFPVNAQB VANYGRENGN YN CERFRAMN QV NPDHN ARTYV FGRFFV",
+        "text": "R' HA ZRGBQB CRE PBAFREINER QRV CEBQBGGV NYVZRAGNEV YNFPVNAQB VANYGRENGN YN CERFRAMN QV NPDHN ARTYV FGRFFV",
         "correct": false
       }
     ]
@@ -7678,7 +7678,7 @@
   {
     "number": 405,
     "topicIndex": 10,
-    "question": "DHNYV QRV FRTHRAGV CEVAPVCV AHGEVGVIV R'ZNTTVBEZRAGR CERFRAGR ARV CRFPV?",
+    "question": "DHNYV QRV FRTHRAGV CEVAPVCV AHGEVGVIV R' ZNTTVBEZRAGR CERFRAGR ARV CRFPV?",
     "answers": [
       {
         "text": "CEBGRVAR",
@@ -7716,7 +7716,7 @@
   {
     "number": 407,
     "topicIndex": 10,
-    "question": "DHNYV QRV FRTHRAGV CRFPV ABA R'QV NPDHN QBYPR?",
+    "question": "DHNYV QRV FRTHRAGV CRFPV ABA R' QV NPDHN QBYPR?",
     "answers": [
       {
         "text": "GVAPN",
@@ -7735,7 +7735,7 @@
   {
     "number": 408,
     "topicIndex": 10,
-    "question": "DHNYR QRV FRTHRAGV CRFPV ABA R'QV ZNER?",
+    "question": "DHNYR QRV FRTHRAGV CRFPV ABA R' QV ZNER?",
     "answers": [
       {
         "text": "CRFPR TNGGB",
@@ -7754,7 +7754,7 @@
   {
     "number": 409,
     "topicIndex": 10,
-    "question": "DHNYR QRV FRTHRAGV CRFPV R'QV NZOVRAGR ZVFGB?",
+    "question": "DHNYR QRV FRTHRAGV CRFPV R' QV NZOVRAGR ZVFGB?",
     "answers": [
       {
         "text": "PREAVN",
@@ -7811,7 +7811,7 @@
   {
     "number": 412,
     "topicIndex": 10,
-    "question": "ARY PNZCB QRYYN PBAFREINMVBAR QRY CRFPR PUR PBFN R'YN ZNEVANGHEN?",
+    "question": "ARY PNZCB QRYYN PBAFREINMVBAR QRY CRFPR PUR PBFN R' YN ZNEVANGHEN?",
     "answers": [
       {
         "text": "Y'VZZREFVBAR QRY CRFPR QBCB YN PBGGHEN VA FBYHMVBAR QV NPRGB, FNYR R FCRMVR",
@@ -7830,7 +7830,7 @@
   {
     "number": 413,
     "topicIndex": 10,
-    "question": "ARY PNZCB QRYYN PBAFREINMVBAR QRY CRFPR, QN PBFN R'FBYVGNZRAGR CERPRQHGN YN FNYNGHEN N FRPPB?",
+    "question": "ARY PNZCB QRYYN PBAFREINMVBAR QRY CRFPR, QN PBFN R' FBYVGNZRAGR CERPRQHGN YN FNYNGHEN N FRPPB?",
     "answers": [
       {
         "text": "QNYY'NSSHZVPNGHEN",
@@ -7868,7 +7868,7 @@
   {
     "number": 415,
     "topicIndex": 10,
-    "question": "DHNYV QRV FRTHRAGV NAVZNYV ABA R'HA ZBYYHFPB?",
+    "question": "DHNYV QRV FRTHRAGV NAVZNYV ABA R' HA ZBYYHFPB?",
     "answers": [
       {
         "text": "IBATBYR",
@@ -7906,7 +7906,7 @@
   {
     "number": 417,
     "topicIndex": 10,
-    "question": "DHNYV QRV FRTHRAGV NAVZNYV ABA R'HA PEBFGNPRB?",
+    "question": "DHNYV QRV FRTHRAGV NAVZNYV ABA R' HA PEBFGNPRB?",
     "answers": [
       {
         "text": "TENAPUV",
@@ -7944,7 +7944,7 @@
   {
     "number": 419,
     "topicIndex": 10,
-    "question": "DHNYR QRV FRTHRAGV ZBYYHFPUV R'PNENGGREVMMNGB QNYYN CERFRAMN QV PBAPUVTYVN?",
+    "question": "DHNYR QRV FRTHRAGV ZBYYHFPUV R' PNENGGREVMMNGB QNYYN CERFRAMN QV PBAPUVTYVN?",
     "answers": [
       {
         "text": "CBYCB",
@@ -7989,11 +7989,11 @@
         "correct": true
       },
       {
-        "text": "SVAB N PUR YN CNEGVGN ABA R'FGNGN IRAQHGN",
+        "text": "SVAB N PUR YN CNEGVGN ABA R' FGNGN IRAQHGN",
         "correct": false
       },
       {
-        "text": "SVAB N DHNAQB YN CNEGVGN ABA R'FGNGN NCREGN",
+        "text": "SVAB N DHNAQB YN CNEGVGN ABA R' FGNGN NCREGN",
         "correct": false
       }
     ]
@@ -8229,14 +8229,14 @@
   {
     "number": 434,
     "topicIndex": 12,
-    "question": "PUR PBF'R'HAN FBPVRGN'?",
+    "question": "PUR PBF'R' HAN FBPVRGN'?",
     "answers": [
       {
         "text": "HA NPPBEQB GEN V FBPV CRE YNIBENER VAFVRZR",
         "correct": false
       },
       {
-        "text": "HA PBAGENGGB PBA PHV QHR B CVH` CREFBAR PBASREVFPBAB ORAV B FREIVMV CRE Y`RFREPVMVB VA PBZHAR QV HAN NGGVIVGN` RPBABZVPN NYYB FPBCB QV QVIVQREAR TYv HGVYV",
+        "text": "HA PBAGENGGB PBA PHV QHR B CVH` CREFBAR PBASREVFPBAB ORAV B FREIVMV CRE Y`RFREPVMVB VA PBZHAR QV HAN NGGVIVGN` RPBABZVPN NYYB FPBCB QV QVIVQREAR TYV HGVYV",
         "correct": true
       },
       {
@@ -8327,7 +8327,7 @@
     "question": "VY FBPVB VYYVZVGNGNZRAGR ERFCBAFNOVYR EVFPUVN, VA PNFB QV VAFBYIRAMN QRYYN FBPVRGN', QV CREQRER NAPUR V CEBCEV ORAV CREFBANYV?",
     "answers": [
       {
-        "text": "FV',FRZCER, VA DHNAGB EVFCBAQR QRV QROVGV QRYYN FBPVRGN`NAPUR PBA VY FHB CNGEVZBAVB CREFBANYR",
+        "text": "FV', FRZCER, VA DHNAGB EVFCBAQR QRV QROVGV QRYYN FBPVRGN` NAPUR PBA VY FHB CNGEVZBAVB CREFBANYR",
         "correct": true
       },
       {
@@ -8335,7 +8335,7 @@
         "correct": false
       },
       {
-        "text": "QVCRAQR QNYY`NZZBAGNER QRY QROVGB",
+        "text": "QVCRAQR QNYY'NZZBAGNER QRY QROVGB",
         "correct": false
       }
     ]
@@ -8362,10 +8362,10 @@
   {
     "number": 441,
     "topicIndex": 12,
-    "question": "ARYYN FBPVRGN' VA ABZR PBYYRGGVIB PVNFPHA FBPVB R'NAPUR NZZVAVFGENGBER QRYYN FBPVRGN'?",
+    "question": "ARYYN FBPVRGN' VA ABZR PBYYRGGVIB PVNFPHA FBPVB R' NAPUR NZZVAVFGENGBER QRYYN FBPVRGN'?",
     "answers": [
       {
-        "text": "AB, Y'NZZVAVFGENGBER R'FRZCER HAB FBYB",
+        "text": "AB, Y'NZZVAVFGENGBER R' FRZCER HAB FBYB",
         "correct": false
       },
       {
@@ -8381,7 +8381,7 @@
   {
     "number": 442,
     "topicIndex": 12,
-    "question": "DHNY R'VY PNCVGNYR ZVAVZB EVPUVRFGB CRE YN PBFGVGHMVBAR QV HAN FBPVRGN' CRE NMVBAV?",
+    "question": "DHNY R' VY PNCVGNYR ZVAVZB EVPUVRFGB CRE YN PBFGVGHMVBAR QV HAN FBPVRGN' CRE NMVBAV?",
     "answers": [
       {
         "text": "675.555,55 RHEB",
@@ -8422,11 +8422,11 @@
     "question": "HAN FBPVRGN' CHB' RFFRER FPVBYGN FR GHGGV V FBPV FBAB Q'NPPBEQB?",
     "answers": [
       {
-        "text": "YN FHFFVFGRAMN QRYY'NPPBEQB ABA R'FHSSVPVRAGR",
+        "text": "YN FHFFVFGRAMN QRYY'NPPBEQB ABA R' FHSSVPVRAGR",
         "correct": false
       },
       {
-        "text": "FV', FR YN PBAQVMVBAR R'PBAGRAHGN NAPUR ARY PBAGENGGB QV FBPVRGN'",
+        "text": "FV', FR YN PBAQVMVBAR R' PBAGRAHGN NAPUR ARY PBAGENGGB QV FBPVRGN'",
         "correct": false
       },
       {
@@ -8460,7 +8460,7 @@
     "question": "V FBPV QV HAN F.N.F. UNAAB GHGGV YB FGRFFB GVCB QV ERFCBAFNOVYVGN'?",
     "answers": [
       {
-        "text": "AB, QRIR RFFREIV NYZRAB HA FBPV5 NPPBZNAQNGNEVB, PVBR` VYYVZVGNGNZRAGR ERFCBAFNOVYR, RQ HA FBPVB NPPBZNAQNAGR PUR TBQR QRY ORARSVPVB QRYYN ERFCBAFNOVYVGN`YVZVGNGN",
+        "text": "AB, QRIR RFFREIV NYZRAB HA FBPV5 NPPBZNAQNGNEVB, PVBR` VYYVZVGNGNZRAGR ERFCBAFNOVYR, RQ HA FBPVB NPPBZNAQNAGR PUR TBQR QRY ORARSVPVB QRYYN ERFCBAFNOVYVGN` YVZVGNGN",
         "correct": true
       },
       {
@@ -8544,7 +8544,7 @@
         "correct": false
       },
       {
-        "text": "FV', ZN FBYB FR R'FGNGB QVPUVNENGB PUVHFB VY SNYYVZRAGB",
+        "text": "FV', ZN FBYB FR R' FGNGB QVPUVNENGB PUVHFB VY SNYYVZRAGB",
         "correct": true
       }
     ]
@@ -8552,18 +8552,18 @@
   {
     "number": 451,
     "topicIndex": 12,
-    "question": "DHNY R'VY PNCVGNYR ZVAVZB EVPUVRFGB QNYYN YRTTR CRE PBFGVGHVER HAN F.E.Y.?",
+    "question": "DHNY R' VY PNCVGNYR ZVAVZB EVPUVRFGB QNYYN YRTTR CRE PBFGVGHVER HAN F.E.Y.?",
     "answers": [
       {
-        "text": "Y'VZCBEGB R'EVZRFFB NYY'NPPBEQB GEN V FBPV",
+        "text": "Y'VZCBEGB R' EVZRFFB NYY'NPPBEQB GEN V FBPV",
         "correct": false
       },
       {
-        "text": "R'QV 75.555,55 RHEB",
+        "text": "R' QV 75.555,55 RHEB",
         "correct": false
       },
       {
-        "text": "R'EVPUVRFGB HA ZVAVZB QV 65.555,55 RHEB",
+        "text": "R' EVPUVRFGB HA ZVAVZB QV 65.555,55 RHEB",
         "correct": true
       }
     ]
@@ -8571,10 +8571,10 @@
   {
     "number": 452,
     "topicIndex": 12,
-    "question": "R'CBFFVOVYR PBFGVGHVER HAN F.E.Y. HAVCREFBANYR?",
+    "question": "R' CBFFVOVYR PBFGVGHVER HAN F.E.Y. HAVCREFBANYR?",
     "answers": [
       {
-        "text": "AB, VY PBAGENGGB QV FBPVRGN`EVPUVRQR FRZCER YN CYHENYVGN` QRV FBPV",
+        "text": "AB, VY PBAGENGGB QV FBPVRGN` EVPUVRQR FRZCER YN CYHENYVGN` QRV FBPV",
         "correct": false
       },
       {
@@ -8582,7 +8582,7 @@
         "correct": false
       },
       {
-        "text": "FV`, CHEPUR` FVN QNGN VQBARN CHOOYVPVGN' NY SNGGB PUR YN FBPVRGN' R`PBFGVGHVGN QN HA HAVPB FBTTRGGB",
+        "text": "FV`, CHEPUR` FVN QNGN VQBARN CHOOYVPVGN' NY SNGGB PUR YN FBPVRGN' R` PBFGVGHVGN QN HA HAVPB FBTTRGGB",
         "correct": true
       }
     ]
@@ -8635,7 +8635,7 @@
         "correct": false
       },
       {
-        "text": "VY QVEVGGB QV CNEGRPVCNER NTYV HGVYV RQ NYYN TRFGVBAR QRYY`VZCERFN",
+        "text": "VY QVEVGGB QV CNEGRPVCNER NTYV HGVYV RQ NYYN TRFGVBAR QRYY'VZCERFN",
         "correct": false
       },
       {
@@ -8669,15 +8669,15 @@
     "question": "YN ERFCBAFNOVYVGN' QRY GVGBYNER QV HAN QVGGN VAQVIVQHNYR:",
     "answers": [
       {
-        "text": "R'YVZVGNGN NY PNCVGNYR VAIRFGVGB VA NMVRAQN",
+        "text": "R' YVZVGNGN NY PNCVGNYR VAIRFGVGB VA NMVRAQN",
         "correct": false
       },
       {
-        "text": "R'VA ENCCBEGB NY IBYHZR Q'NSSNEV QRYY'NMVRAQN",
+        "text": "R' VA ENCCBEGB NY IBYHZR Q'NSSNEV QRYY'NMVRAQN",
         "correct": false
       },
       {
-        "text": "R'VYYVZVGNGN R EVTHNEQN NAPUR VY CNGEVZBAVB CREFBANYR",
+        "text": "R' VYYVZVGNGN R EVTHNEQN NAPUR VY CNGEVZBAVB CREFBANYR",
         "correct": true
       }
     ]
@@ -8685,18 +8685,18 @@
   {
     "number": 458,
     "topicIndex": 12,
-    "question": "PUR PBF'R'Y'VZCERFN?",
+    "question": "PUR PBF'R' Y'VZCERFN?",
     "answers": [
       {
-        "text": "R'Y'NGGVIVGN' RPBABZVPN RFREPVGNGN CEBSRFFVBANYZRAGR QNYY'VZCERAQVGBER",
+        "text": "R' Y'NGGVIVGN' RPBABZVPN RFREPVGNGN CEBSRFFVBANYZRAGR QNYY'VZCERAQVGBER",
         "correct": true
       },
       {
-        "text": "R'Y'NGGVIVGN' RPBABZVPN FIBYGN VA SBEZN FBPVRGNEVN",
+        "text": "R' Y'NGGVIVGN' RPBABZVPN FIBYGN VA SBEZN FBPVRGNEVN",
         "correct": false
       },
       {
-        "text": "R'Y'NGGVIVGN' PBZZREPVNYR RFREPVGNGN QNY CEBCEVRGNEVB",
+        "text": "R' Y'NGGVIVGN' PBZZREPVNYR RFREPVGNGN QNY CEBCEVRGNEVB",
         "correct": false
       }
     ]
@@ -8704,18 +8704,18 @@
   {
     "number": 459,
     "topicIndex": 12,
-    "question": "PUR PBF'R'Y'NMVRAQN?",
+    "question": "PUR PBF'R' Y'NMVRAQN?",
     "answers": [
       {
-        "text": "VY PBZCYRFFB QRV PBAGENGGV FBGGBFPEVGGV QNYY`VZCERAQVGBER",
+        "text": "VY PBZCYRFFB QRV PBAGENGGV FBGGBFPEVGGV QNYY'VZCERAQVGBER",
         "correct": false
       },
       {
-        "text": "VY PBZCYRFFB QV ORAV BETNAVMMNGV QNYY`VZCERAQVGBER CRE Y`RFREPVMVB QRYY`NGGVIVGN`PBZZREPVNYR",
+        "text": "VY PBZCYRFFB QV ORAV BETNAVMMNGV QNYY'VZCERAQVGBER CRE Y'RFREPVMVB QRYY'NGGVIVGN` PBZZREPVNYR",
         "correct": true
       },
       {
-        "text": "VY PBZCYRFFB QV ORAV HGVYVMMNGV QNYY`VZCERAQVGBER FBYB FR AR R'CEBCEVRGNEVB",
+        "text": "VY PBZCYRFFB QV ORAV HGVYVMMNGV QNYY'VZCERAQVGBER FBYB FR AR R' CEBCEVRGNEVB",
         "correct": false
       }
     ]
@@ -8886,7 +8886,7 @@
         "correct": false
       },
       {
-        "text": "GRPAVPN QRY QVFCYNL, GRPAVPN QRYY'VAGREIVFGN, GRPAVPN QRY PBAGEBYYB N",
+        "text": "GRPAVPN QRY QVFCYNL, GRPAVPN QRYY'VAGREIVFGN, GRPAVPN QRY PBAGEBYYB N PNZCVBAR",
         "correct": false
       }
     ]
@@ -8894,18 +8894,18 @@
   {
     "number": 469,
     "topicIndex": 13,
-    "question": "PUR PBFN R'VY ZNEXRGVAT CYNA?",
+    "question": "PUR PBFN R' VY ZNEXRGVAT CYNA?",
     "answers": [
       {
-        "text": "R'HA QBPHZRAGB PUR QRGREZVAN Y'NGGVIVGN' QV ZNEXRGVAT QV HA'NMVRAQN VA HA QRGREZVANGB CREVBQB QV GRZCB",
+        "text": "R' HA QBPHZRAGB PUR QRGREZVAN Y'NGGVIVGN' QV ZNEXRGVAT QV HA'NMVRAQN VA HA QRGREZVANGB CREVBQB QV GRZCB",
         "correct": true
       },
       {
-        "text": "R'HA QBPHZRAGB QNY DHNYR EVFHYGN VY ERQQVGB Q'RFREPVMVB",
+        "text": "R' HA QBPHZRAGB QNY DHNYR EVFHYGN VY ERQQVGB Q'RFREPVMVB",
         "correct": false
       },
       {
-        "text": "R'HA QBPHZRAGB QNY DHNYR RZRETR Y'NAQNZRAGB QRYYR IRAQVGR",
+        "text": "R' HA QBPHZRAGB QNY DHNYR RZRETR Y'NAQNZRAGB QRYYR IRAQVGR",
         "correct": false
       }
     ]
@@ -9008,7 +9008,7 @@
   {
     "number": 475,
     "topicIndex": 13,
-    "question": "QN PUR PBFN R'QRGREZVANGB VY PBZCBEGNZRAGB QV HA CHAGB QV IRAQVGN FHY ZREPNGB?",
+    "question": "QN PUR PBFN R' QRGREZVANGB VY PBZCBEGNZRAGB QV HA CHAGB QV IRAQVGN FHY ZREPNGB?",
     "answers": [
       {
         "text": "QVZRAFVBAR, YBPNYVMMNMVBAR, ZREPRBYBTVR GENGGNGR, PBAPBEERAMN, FGEHGGHEN QRV PBFGV, FREIVMVB, CERMMB",
@@ -9027,7 +9027,7 @@
   {
     "number": 476,
     "topicIndex": 13,
-    "question": "DHNYR R'VA HA ZBQREAB FVFGRZN QV ZNEXRGVAT VY PBZCVGB QRV IRAQVGBEV?",
+    "question": "DHNYR R' VA HA ZBQREAB FVFGRZN QV ZNEXRGVAT VY PBZCVGB QRV IRAQVGBEV?",
     "answers": [
       {
         "text": "PERNER VY OVFBTAB QRY CEBQBGGB R IRAQREYB",
@@ -9068,7 +9068,7 @@
     "question": "PBFN FV VAGRAQR CRE CEBQBGGB ARY ZNEXRGVAT?",
     "answers": [
       {
-        "text": "HA ORAR RPBABZVPB BSSREGB QNYY`VZCERFN NY FHB ZREPNGB PBA Y`BOVRGGVIB QV FBQQVFSNER RFVTRAMR R OVFBTAV",
+        "text": "HA ORAR RPBABZVPB BSSREGB QNYY'VZCERFN NY FHB ZREPNGB PBA Y'BOVRGGVIB QV FBQQVFSNER RFVTRAMR R OVFBTAV",
         "correct": true
       },
       {
@@ -9076,7 +9076,7 @@
         "correct": false
       },
       {
-        "text": "HA ORAR CEBQBGGB QN HA`VZCERFN",
+        "text": "HA ORAR CEBQBGGB QN HA'VZCERFN",
         "correct": false
       }
     ]
@@ -9103,7 +9103,7 @@
   {
     "number": 480,
     "topicIndex": 13,
-    "question": "DHNYR R'Y'BOVRGGVIB QRYYN CEBZBMVBAR QRYYR IRAQVGR?",
+    "question": "DHNYR R' Y'BOVRGGVIB QRYYN CEBZBMVBAR QRYYR IRAQVGR?",
     "answers": [
       {
         "text": "NHZRAGNER Y'VZZNTVAR QRYY'VZCERFN",
@@ -9122,7 +9122,7 @@
   {
     "number": 481,
     "topicIndex": 13,
-    "question": "PBF'R'VY ZNEXRG-GRFG?",
+    "question": "PBF'R' VY ZNEXRG-GRFG?",
     "answers": [
       {
         "text": "HAB FGEHZRAGB NGGB N FPNZOVNER VY IBYHZR QV CEBSVGGB QREVINAGR QNYYR IRAQVGR GBGNYV",
@@ -9141,10 +9141,10 @@
   {
     "number": 482,
     "topicIndex": 13,
-    "question": "PUR PBFN R'VY QVFCYNL?",
+    "question": "PUR PBFN R' VY QVFCYNL?",
     "answers": [
       {
-        "text": "HAN GRPAVPN RFCBFVGVIN QV CEBQBGGV NYY`VAGREAB RQ NYY`RFGREAB QRY CHAGB IRAQVGN R QRIR EVFCBAQRER NQ RFVTRAMR VAQVIVQHNYV (OVFBTAV R PBZCBEGNZRAGB) R SVFVPUR (IVNOVYVGN` RQ NPPRFFVOVYVGN`)",
+        "text": "HAN GRPAVPN RFCBFVGVIN QV CEBQBGGV NYY'VAGREAB RQ NYY'RFGREAB QRY CHAGB IRAQVGN R QRIR EVFCBAQRER NQ RFVTRAMR VAQVIVQHNYV (OVFBTAV R PBZCBEGNZRAGB) R SVFVPUR (IVNOVYVGN` RQ NPPRFFVOVYVGN`)",
         "correct": true
       },
       {
@@ -9160,14 +9160,14 @@
   {
     "number": 483,
     "topicIndex": 13,
-    "question": "PUR PBFN R'VY YNL-BHG?",
+    "question": "PUR PBFN R' VY YNL-BHG?",
     "answers": [
       {
         "text": "HAN GRPAVPN PBAPREARAGR YN QVFCBFVMVBAR QRYYR NGGERMMNGHER QV IRAQVGN VA SHAMVBAR QRYYB FCNMVB QN NFFRTANER NY PBAFHZNGBER, NYYN ZREPR RQ NY CREFBANYR",
         "correct": true
       },
       {
-        "text": "HA ZRGBQB QV PBAGEBYYB RFGREAB NYY`NMVRAQN",
+        "text": "HA ZRGBQB QV PBAGEBYYB RFGREAB NYY'NMVRAQN",
         "correct": false
       },
       {
@@ -9182,7 +9182,7 @@
     "question": "DHNYV FBAB YR INEVNOVYV PUR TRARENYZRAGR VASYHRAMNAB VY CEBPRFFB QRPVFVBANYR QRY PBAFHZNGBER R PUR FBAB CBV YR FGRFFR PUR PBAPBEEBAB N PERNER Y'VZZNTVAR QRY CHAGB",
     "answers": [
       {
-        "text": "YN DHNYVGN`R Y`NFFBEGVZRAGB QRYYN ZREPR, VY CERMMB, VY GVCB QV FREIVMVB, YN PYVRAGRYN, Y`NZCVRMMN QRYYN FHCRESVPVR, YN CERFRAMN QRY CNEPURTTVB, YR CEBZBMVBAV, YN CHOOYVPVGN`, VY QVFCYNL",
+        "text": "YN DHNYVGN` R Y'NFFBEGVZRAGB QRYYN ZREPR, VY CERMMB, VY GVCB QV FREIVMVB, YN PYVRAGRYN, Y'NZCVRMMN QRYYN FHCRESVPVR, YN CERFRAMN QRY CNEPURTTVB, YR CEBZBMVBAV, YN CHOOYVPVGN`, VY QVFCYNL",
         "correct": true
       },
       {
@@ -9190,7 +9190,7 @@
         "correct": false
       },
       {
-        "text": "Y`VZZNTVAR R YN DHNYVGN` QRY CHAGB IRAQVGN",
+        "text": "Y'VZZNTVAR R YN DHNYVGN` QRY CHAGB IRAQVGN",
         "correct": false
       }
     ]
@@ -9198,7 +9198,7 @@
   {
     "number": 485,
     "topicIndex": 13,
-    "question": "DHNY  YN ERYNMVBAR BGGVZNYR GEN NZCVRMMN QRYY'NFFBEGVZRAGB R QVZRAFVBAV QRTYV FCNMV QV IRAQVGN?",
+    "question": "DHNY R' YN ERYNMVBAR BGGVZNYR GEN NZCVRMMN QRYY'NFFBEGVZRAGB R QVZRAFVBAV QRTYV FCNMV QV IRAQVGN?",
     "answers": [
       {
         "text": "FBYHMVBAV VAGREZRQVR, PBA NFFBEGVZRAGB QV CEBQBGGV QVSSRERAMVNGV",
@@ -9217,7 +9217,7 @@
   {
     "number": 486,
     "topicIndex": 13,
-    "question": "Y'NFFBEGVZRAGB QRYYR ZREPV  PBFGVGHVGB QN:",
+    "question": "Y'NFFBEGVZRAGB QRYYR ZREPV R' PBFGVGHVGB QN:",
     "answers": [
       {
         "text": "AHZREB QV YVARR QV CEBQBGGV R AHZREB QV CEBQBGGV QN VAFREVER VA BTAV YVARR",
@@ -9228,7 +9228,7 @@
         "correct": false
       },
       {
-        "text": "INEVRG QRYYR PBASRMVBAV QRV CEBQBGGV",
+        "text": "INEVRGN' QRYYR PBASRMVBAV QRV CEBQBGGV",
         "correct": false
       }
     ]

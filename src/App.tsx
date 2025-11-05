@@ -80,7 +80,7 @@ function App() {
         }
 
       }
-    }, 1500); // 1.5 secondi di pausa per mostrare il feedback
+    }, 1200); // 1.2 secondi di pausa per mostrare il feedback
   };
 
 
